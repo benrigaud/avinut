@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { asset } from '../lib/asset'
 import './Breadcrumbs.css'
 
 // items: [{ label, to, icon }] — last item renders as plain text (current page)
@@ -13,8 +14,8 @@ function Breadcrumbs({ items = [] }) {
             <span
               className="breadcrumbs__icon"
               style={{
-                maskImage: 'url(/images/icons/icon-home.svg)',
-                WebkitMaskImage: 'url(/images/icons/icon-home.svg)',
+                maskImage: `url(${asset('/images/icons/icon-home.svg')})`,
+                WebkitMaskImage: `url(${asset('/images/icons/icon-home.svg')})`,
               }}
             />
           ) : (

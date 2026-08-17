@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react'
 import Button from '../Button'
 import { useInView } from '../../hooks/useInView'
+import { asset } from '../../lib/asset'
 import './BestSellers.css'
 
 const products = [
@@ -11,7 +12,7 @@ const products = [
     originalPrice: 18.99,
     rating: 4.5,
     reviews: 45,
-    image: '/images/product/product-image-01.jpg',
+    image: asset('/images/product/product-image-01.jpg'),
   },
   {
     id: 2,
@@ -20,7 +21,7 @@ const products = [
     originalPrice: 18.99,
     rating: 4.5,
     reviews: 45,
-    image: '/images/product/product-image-02.jpg',
+    image: asset('/images/product/product-image-02.jpg'),
     badge: 'Best Seller',
   },
   {
@@ -30,7 +31,7 @@ const products = [
     originalPrice: 18.99,
     rating: 4.5,
     reviews: 45,
-    image: '/images/product/product-image-03.jpg',
+    image: asset('/images/product/product-image-03.jpg'),
   },
   {
     id: 4,
@@ -39,7 +40,7 @@ const products = [
     originalPrice: 18.99,
     rating: 4.5,
     reviews: 45,
-    image: '/images/product/product-image-04.jpg',
+    image: asset('/images/product/product-image-04.jpg'),
   },
   {
     id: 5,
@@ -48,7 +49,7 @@ const products = [
     originalPrice: 18.99,
     rating: 4.5,
     reviews: 45,
-    image: '/images/product/product-image-05.jpg',
+    image: asset('/images/product/product-image-05.jpg'),
   },
 ]
 
@@ -127,8 +128,8 @@ function ProductCard({ product }) {
         <span
           className="product-card__rating-star"
           style={{
-            maskImage: 'url(/images/icons/icon-star.svg)',
-            WebkitMaskImage: 'url(/images/icons/icon-star.svg)',
+            maskImage: `url(${asset('/images/icons/icon-star.svg')})`,
+            WebkitMaskImage: `url(${asset('/images/icons/icon-star.svg')})`,
           }}
         />
         <span className="product-card__rating-value">

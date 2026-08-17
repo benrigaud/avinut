@@ -7,7 +7,7 @@ import Product from './pages/Product'
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <OfferBar />
       <Header />
       <Routes>

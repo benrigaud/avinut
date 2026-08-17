@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react'
 import { useInView } from '../../hooks/useInView'
+import { asset } from '../../lib/asset'
 import './Testimonials.css'
 
 const testimonials = [
@@ -37,8 +38,8 @@ function Stars({ rating }) {
           key={i}
           className={`star${i < rating ? ' star--filled' : ''}`}
           style={{
-            maskImage: 'url(/images/icons/icon-star.svg)',
-            WebkitMaskImage: 'url(/images/icons/icon-star.svg)',
+            maskImage: `url(${asset('/images/icons/icon-star.svg')})`,
+            WebkitMaskImage: `url(${asset('/images/icons/icon-star.svg')})`,
           }}
         />
       ))}
@@ -100,8 +101,8 @@ function Testimonials() {
             <span
               className="testimonials__nav-icon testimonials__nav-icon--prev"
               style={{
-                maskImage: 'url(/images/icons/icon-chevron.svg)',
-                WebkitMaskImage: 'url(/images/icons/icon-chevron.svg)',
+                maskImage: `url(${asset('/images/icons/icon-chevron.svg')})`,
+                WebkitMaskImage: `url(${asset('/images/icons/icon-chevron.svg')})`,
               }}
             />
           </button>
@@ -115,8 +116,8 @@ function Testimonials() {
             <span
               className="testimonials__nav-icon"
               style={{
-                maskImage: 'url(/images/icons/icon-chevron.svg)',
-                WebkitMaskImage: 'url(/images/icons/icon-chevron.svg)',
+                maskImage: `url(${asset('/images/icons/icon-chevron.svg')})`,
+                WebkitMaskImage: `url(${asset('/images/icons/icon-chevron.svg')})`,
               }}
             />
           </button>

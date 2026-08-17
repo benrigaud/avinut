@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
+import { asset } from '../lib/asset'
 import './Header.css'
 
 function Header() {
@@ -9,7 +10,7 @@ function Header() {
     <header className="header">
       <div className="header__container">
         <Link to="/" className="header__logo" onClick={() => setIsMenuOpen(false)}>
-          <img src="/images/logo.png" alt="Avinut" />
+          <img src={asset('/images/logo.png')} alt="Avinut" />
         </Link>
 
         <div className="header__right">
@@ -23,8 +24,8 @@ function Header() {
               <span
                 className="header__cart-icon"
                 style={{
-                  maskImage: 'url(/images/icons/icon-cart.svg)',
-                  WebkitMaskImage: 'url(/images/icons/icon-cart.svg)',
+                  maskImage: `url(${asset('/images/icons/icon-cart.svg')})`,
+                  WebkitMaskImage: `url(${asset('/images/icons/icon-cart.svg')})`,
                 }}
               />
             </button>

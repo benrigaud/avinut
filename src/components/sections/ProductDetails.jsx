@@ -1,13 +1,14 @@
 import { useState } from 'react'
 import Button from '../Button'
 import { useInView } from '../../hooks/useInView'
+import { asset } from '../../lib/asset'
 import './ProductDetails.css'
 
 const images = [
-  '/images/product/product-image-01.jpg',
-  '/images/product/product-image-02.jpg',
-  '/images/product/product-image-03.jpg',
-  '/images/product/product-image-04.jpg',
+  asset('/images/product/product-image-01.jpg'),
+  asset('/images/product/product-image-02.jpg'),
+  asset('/images/product/product-image-03.jpg'),
+  asset('/images/product/product-image-04.jpg'),
 ]
 
 const sizes = ['4 onz', '8 onz', '12 onz']
@@ -64,8 +65,8 @@ function ProductDetails() {
             <span
               className="product-details__rating-star"
               style={{
-                maskImage: 'url(/images/icons/icon-star.svg)',
-                WebkitMaskImage: 'url(/images/icons/icon-star.svg)',
+                maskImage: `url(${asset('/images/icons/icon-star.svg')})`,
+                WebkitMaskImage: `url(${asset('/images/icons/icon-star.svg')})`,
               }}
             />
             <span className="product-details__rating-value">4.5 Rating</span>
@@ -149,8 +150,8 @@ function ProductDetails() {
             <span
               className="product-details__shipping-icon"
               style={{
-                maskImage: 'url(/images/icons/icon-shipping.svg)',
-                WebkitMaskImage: 'url(/images/icons/icon-shipping.svg)',
+                maskImage: `url(${asset('/images/icons/icon-shipping.svg')})`,
+                WebkitMaskImage: `url(${asset('/images/icons/icon-shipping.svg')})`,
               }}
             />
             <strong>Free Shipping</strong> on orders over $100

@@ -1,4 +1,5 @@
 import { useInView } from '../../hooks/useInView'
+import { asset } from '../../lib/asset'
 import './CategoryCards.css'
 
 const categories = [
@@ -7,27 +8,27 @@ const categories = [
     name: 'Bird Foods',
     description:
       'Finally a clean, organic food you can feel good about feeding every day.',
-    icon: '/images/icons/icon-bird.svg',
+    icon: asset('/images/icons/icon-bird.svg'),
   },
   {
     id: 2,
     name: 'Fish Foods',
     description:
       'Your fish are thriving thanks to this nutritious and balanced diet.',
-    icon: '/images/icons/icon-fish.svg',
+    icon: asset('/images/icons/icon-fish.svg'),
   },
   {
     id: 3,
     name: 'Cat Foods',
     description: 'A nutritious blend that keeps your cat purring with delight.',
-    icon: '/images/icons/icon-cat.svg',
+    icon: asset('/images/icons/icon-cat.svg'),
   },
   {
     id: 4,
     name: 'Small Animal Foods',
     description:
       'A perfect blend of flavors that keeps your little friends happy and healthy.',
-    icon: '/images/icons/icon-small.svg',
+    icon: asset('/images/icons/icon-small.svg'),
   },
 ]
 

@@ -1,5 +1,6 @@
 import Button from '../Button'
 import { useInView } from '../../hooks/useInView'
+import { asset } from '../../lib/asset'
 import './Hero.css'
 
 function Hero() {
@@ -26,7 +27,7 @@ function Hero() {
           </div>
         </div>
         <div className="hero__media">
-          <img src="/images/hero.jpg" alt="Avinut Daily Vitality bird supplement" />
+          <img src={asset('/images/hero.jpg')} alt="Avinut Daily Vitality bird supplement" />
         </div>
       </div>
     </section>

@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { useInView } from '../hooks/useInView'
+import { asset } from '../lib/asset'
 import './Footer.css'
 
 function SocialIcon({ label, children }) {
@@ -24,8 +25,8 @@ function Footer() {
             <span
               className="footer__newsletter-icon"
               style={{
-                maskImage: 'url(/images/icons/icon-bird.svg)',
-                WebkitMaskImage: 'url(/images/icons/icon-bird.svg)',
+                maskImage: `url(${asset('/images/icons/icon-bird.svg')})`,
+                WebkitMaskImage: `url(${asset('/images/icons/icon-bird.svg')})`,
               }}
             />
             <div>
@@ -52,7 +53,7 @@ function Footer() {
 
         <div className="footer__main">
           <div className="footer__brand">
-            <img className="footer__logo" src="/images/logo.png" alt="Avinut" />
+            <img className="footer__logo" src={asset('/images/logo.png')} alt="Avinut" />
             <p className="footer__tagline">
               Clean, organic bird nutrition made with love — supporting
               healthier, happier birds every day.
