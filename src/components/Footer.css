@@ -1,34 +1,227 @@
 .footer {
+  padding: 40px;
+  background: var(--color-clear);
+  border-top: 1px solid var(--color-clear);
+}
+
+.footer__container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.footer__newsletter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background: var(--color-green);
+  border-radius: 16px;
+  padding: 24px 40px;
+  margin-bottom: 48px;
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.footer__newsletter.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.footer__newsletter-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer__newsletter-icon {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  background-color: var(--color-white);
+  mask-size: contain;
+  mask-repeat: no-repeat;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+}
+
+.footer__newsletter-title {
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-white);
+  margin-bottom: 4px;
+}
+
+.footer__newsletter-subtitle {
+  font-size: 14px;
+  color: var(--color-white);
+  opacity: 0.9;
+}
+
+.footer__newsletter-form {
+  display: flex;
+  gap: 12px;
+}
+
+.footer__newsletter-form input {
+  width: 220px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  font-family: var(--font-body);
+  font-size: 14px;
+}
+
+.footer__newsletter-form input:focus {
+  outline: 2px solid var(--color-black);
+}
+
+.footer__newsletter-form button {
+  background: var(--color-blue);
+  color: var(--color-white);
+  border: none;
+  border-radius: 50px;
+  padding: 12px 28px;
+  font-family: var(--font-heading);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.footer__newsletter-form button:hover {
+  opacity: 0.85;
+}
+
+.footer__main {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr auto;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.footer__brand {
   display: flex;
   flex-direction: column;
-  align-items: center;
   gap: 12px;
-  padding: 30px 40px;
-  border-top: 1px solid var(--color-clear);
-  text-align: center;
+  max-width: 280px;
 }
 
 .footer__logo {
-  font-family: var(--font-heading);
-  font-size: 18px;
-  font-weight: 800;
+  width: 90px;
+  height: auto;
+}
+
+.footer__tagline {
+  font-size: 14px;
+  color: var(--color-gray);
 }
 
 .footer__nav {
   display: flex;
-  gap: 20px;
+  flex-direction: column;
+  gap: 12px;
 }
 
 .footer__nav a {
   text-decoration: none;
   color: var(--color-black);
+  font-weight: 600;
+  font-size: 14px;
 }
 
 .footer__nav a:hover {
   color: var(--color-blue);
 }
 
-.footer__copy {
+.footer__social {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.footer__social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 25px;
+  height: 25px;
+  color: var(--color-black);
+  transition: color 0.15s ease;
+}
+
+.footer__social-link:hover {
+  color: var(--color-blue);
+}
+
+.footer__social-link svg {
+  width: 100%;
+  height: 100%;
+}
+
+.footer__bottom {
+  padding-top: 24px;
+  border-top: 1px solid var(--color-clear);
+  text-align: right;
+}
+
+.footer__bottom p {
   font-size: 13px;
   color: var(--color-gray);
+}
+
+.footer__bottom a {
+  color: var(--color-gray);
+  text-decoration: underline;
+}
+
+.footer__bottom a:hover {
+  color: var(--color-blue);
+}
+
+@media (max-width: 860px) {
+  .footer__newsletter {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer__newsletter-form {
+    width: 100%;
+  }
+
+  .footer__newsletter-form input {
+    flex: 1;
+    width: auto;
+  }
+
+  .footer__main {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer__bottom {
+    text-align: center;
+  }
+}
+
+@media (max-width: 500px) {
+  .footer__main {
+    grid-template-columns: 1fr;
+  }
+
+  .footer__newsletter {
+    padding: 24px;
+  }
+
+  .footer__newsletter-form {
+    flex-direction: column;
+  }
+
+  .footer__newsletter-form input,
+  .footer__newsletter-form button {
+    width: 100%;
+  }
 }

@@ -6,7 +6,14 @@ import BestSellers from '../components/sections/BestSellers'
 function Product() {
   return (
     <main>
-      <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label: 'Product Name' }]} />
+      <Breadcrumbs
+        items={[
+          { label: 'Home', to: '/', icon: true },
+          { label: 'Shop' },
+          { label: 'Bird Food' },
+          { label: 'Daily Vitality' },
+        ]}
+      />
       <ProductDetails />
       <Testimonials />
       <BestSellers />

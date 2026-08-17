@@ -1,10 +1,15 @@
 .breadcrumbs {
+  padding: 50px 40px 16px;
+  font-size: 14px;
+  color: var(--color-gray);
+}
+
+.breadcrumbs__container {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  padding: 16px 40px;
-  font-size: 14px;
-  color: var(--color-gray);
+  max-width: 1100px;
+  margin: 0 auto;
 }
 
 .breadcrumbs__item {
@@ -25,4 +30,21 @@
 .breadcrumbs__current {
   color: var(--color-black);
   font-weight: 600;
+}
+
+.breadcrumbs__icon {
+  display: block;
+  width: 13px;
+  height: 13px;
+  background-color: var(--color-gray);
+  mask-size: contain;
+  mask-repeat: no-repeat;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+}
+
+.breadcrumbs a:hover .breadcrumbs__icon {
+  background-color: var(--color-blue);
 }

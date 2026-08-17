@@ -1,7 +1,71 @@
 @font-face {
   font-family: 'Grityle';
-  src: url('./assets/fonts/Grityle-ExtraBlack.woff') format('woff');
-  font-weight: 800 900;
+  src: url('./assets/fonts/Grityle-Thin.woff') format('woff');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Grityle';
+  src: url('./assets/fonts/Grityle-ExtraLight.woff') format('woff');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Grityle';
+  src: url('./assets/fonts/Grityle-Light.woff') format('woff');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Grityle';
+  src: url('./assets/fonts/Grityle-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Grityle';
+  src: url('./assets/fonts/Grityle-Medium.woff') format('woff');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Grityle';
+  src: url('./assets/fonts/Grityle-SemiBold.woff') format('woff');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Grityle';
+  src: url('./assets/fonts/Grityle-Bold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Grityle';
+  src: url('./assets/fonts/Grityle-ExtraBold.woff') format('woff');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Grityle';
+  src: url('./assets/fonts/Grityle-Black.woff') format('woff');
+  font-weight: 900;
   font-style: normal;
   font-display: swap;
 }
@@ -14,6 +78,7 @@
   --color-light-gray: #cfcfcf;
   --color-clear: #e8e8e8;
   --color-white: #fff;
+  --color-yellow: #ffc107;
 
   --font-heading: 'Grityle', 'Montserrat', sans-serif;
   --font-body: 'Montserrat', sans-serif;
@@ -41,8 +106,12 @@ h2,
 h3,
 h4 {
   font-family: var(--font-heading);
-  font-weight: 800;
+  font-weight: 900;
   margin: 0;
+}
+
+h2 {
+  font-weight: 600;
 }
 
 p {

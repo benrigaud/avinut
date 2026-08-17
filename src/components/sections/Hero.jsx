@@ -1,15 +1,32 @@
 import Button from '../Button'
+import { useInView } from '../../hooks/useInView'
 import './Hero.css'
 
 function Hero() {
+  const [ref, inView] = useInView()
+
   return (
-    <section className="hero">
-      <div className="hero__content">
-        <h1>Welcome to Avinut</h1>
-        <p>Short intro copy about the brand goes here.</p>
-        <div className="hero__actions">
-          <Button variant="blue">Shop Now</Button>
-          <Button variant="outline">Learn More</Button>
+    <section ref={ref} className={`hero${inView ? ' is-visible' : ''}`}>
+      <div className="hero__container">
+        <div className="hero__content">
+          <h1>
+            Better food.
+            <br />
+            <span className="hero__highlight">Happier birds.</span>
+            <br />
+            A healthier planet.
+          </h1>
+          <p>
+            Made with essential vitamins and minerals, Daily Vitality helps
+            promote healthy feathers.
+          </p>
+          <div className="hero__actions">
+            <Button variant="black">Shop Bird Food</Button>
+            <Button variant="outline">About Us</Button>
+          </div>
+        </div>
+        <div className="hero__media">
+          <img src="/images/hero.jpg" alt="Avinut Daily Vitality bird supplement" />
         </div>
       </div>
     </section>
