@@ -1,0 +1,38 @@
+.best-sellers {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.best-sellers h2 {
+  margin-bottom: 32px;
+}
+
+.best-sellers__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.product-card__image {
+  width: 100%;
+  aspect-ratio: 1;
+  background: var(--color-clear);
+  border-radius: 8px;
+}
+
+.product-card__name {
+  font-weight: 600;
+}
+
+.product-card__price {
+  color: var(--color-gray);
+}

@@ -1,0 +1,60 @@
+@font-face {
+  font-family: 'Grityle';
+  src: url('./assets/fonts/Grityle-ExtraBlack.woff') format('woff');
+  font-weight: 800 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --color-blue: #1585e2;
+  --color-green: #a1bf5f;
+  --color-black: #404041;
+  --color-gray: #9f9fa0;
+  --color-light-gray: #cfcfcf;
+  --color-clear: #e8e8e8;
+  --color-white: #fff;
+
+  --font-heading: 'Grityle', 'Montserrat', sans-serif;
+  --font-body: 'Montserrat', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-black);
+  background: var(--color-white);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}

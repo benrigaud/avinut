@@ -1,0 +1,32 @@
+.product-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 40px;
+}
+
+.product-details__image {
+  flex: 1 1 320px;
+  aspect-ratio: 1;
+  background: var(--color-clear);
+  border-radius: 8px;
+}
+
+.product-details__info {
+  flex: 1 1 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.product-details__price {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--color-blue);
+}
+
+.product-details__actions {
+  display: flex;
+  gap: 16px;
+}

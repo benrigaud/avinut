@@ -1,0 +1,32 @@
+.categories {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.categories h2 {
+  margin-bottom: 32px;
+}
+
+.categories__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 24px;
+}
+
+.category-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.category-card__image {
+  width: 100%;
+  aspect-ratio: 1;
+  background: var(--color-clear);
+  border-radius: 8px;
+}
+
+.category-card p {
+  font-weight: 600;
+}

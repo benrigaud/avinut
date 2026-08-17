@@ -1,0 +1,35 @@
+.testimonials {
+  padding: 60px 40px;
+  text-align: center;
+  background: var(--color-clear);
+}
+
+.testimonials h2 {
+  margin-bottom: 32px;
+}
+
+.testimonials__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.testimonial-card {
+  margin: 0;
+  padding: 24px;
+  background: var(--color-white);
+  border-radius: 8px;
+  text-align: left;
+}
+
+.testimonial-card p {
+  margin-bottom: 12px;
+}
+
+.testimonial-card cite {
+  font-style: normal;
+  font-weight: 600;
+  color: var(--color-gray);
+}
