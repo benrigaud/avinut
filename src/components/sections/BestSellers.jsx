@@ -142,7 +142,16 @@ function ProductCard({ product }) {
 
       <div className="product-card__actions">
         <QuantityStepper value={quantity} onChange={setQuantity} />
-        <Button variant="blue">Add to Cart</Button>
+        <Button variant="blue" className="product-card__add-btn" aria-label="Add to cart">
+          <span
+            className="product-card__add-icon"
+            style={{
+              maskImage: `url(${asset('/images/icons/icon-cart.svg')})`,
+              WebkitMaskImage: `url(${asset('/images/icons/icon-cart.svg')})`,
+            }}
+          />
+          <span className="product-card__add-label">Add to Cart</span>
+        </Button>
       </div>
     </div>
   )
@@ -165,7 +174,7 @@ function BestSellers() {
     const el = trackRef.current
     if (!el) return
     const card = el.querySelector('.product-card')
-    const amount = card ? card.offsetWidth + 24 : el.clientWidth
+    const amount = card ? card.offsetWidth + 20 : el.clientWidth
     el.scrollBy({ left: direction * amount, behavior: 'smooth' })
   }
 

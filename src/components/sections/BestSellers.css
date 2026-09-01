@@ -14,7 +14,8 @@
 
 .best-sellers__track {
   display: flex;
-  gap: 24px;
+  gap: 20px;
+  padding-right: 20px;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   scrollbar-width: none;
@@ -175,8 +176,23 @@
 .product-card__actions {
   display: flex;
   align-items: center;
+  justify-content: space-between;
+  width: 100%;
   gap: 12px;
   margin-top: 8px;
+}
+
+.product-card__add-icon {
+  display: none;
+  width: 18px;
+  height: 18px;
+  background-color: var(--color-white);
+  mask-size: contain;
+  mask-repeat: no-repeat;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
 }
 
 .quantity-stepper {
@@ -264,5 +280,21 @@
     margin: 0 -40px;
     padding: 0 40px;
     scroll-padding-left: 40px;
+  }
+
+  .product-card__add-btn {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .product-card__add-icon {
+    display: block;
+  }
+
+  .product-card__add-label {
+    display: none;
   }
 }

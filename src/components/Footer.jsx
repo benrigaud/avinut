@@ -1,3 +1,4 @@
+import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useInView } from '../hooks/useInView'
 import { asset } from '../lib/asset'
@@ -13,9 +14,24 @@ function SocialIcon({ label, children }) {
 
 function Footer() {
   const [ref, inView] = useInView()
+  const footerRef = useRef(null)
+  const [atBottom, setAtBottom] = useState(false)
+
+  useEffect(() => {
+    const el = footerRef.current
+    if (!el) return undefined
+
+    const observer = new IntersectionObserver(
+      ([entry]) => setAtBottom(entry.isIntersecting),
+      { threshold: 0.2 }
+    )
+
+    observer.observe(el)
+    return () => observer.disconnect()
+  }, [])
 
   return (
-    <footer className="footer">
+    <footer className="footer" ref={footerRef}>
       <div className="footer__container">
         <div
           ref={ref}
@@ -107,6 +123,15 @@ function Footer() {
           </p>
         </div>
       </div>
+
+      <a
+        href="https://benrigaud.com"
+        target="_blank"
+        rel="noopener noreferrer"
+        className={`built-by${atBottom ? ' is-visible' : ''}`}
+      >
+        Built by Ben
+      </a>
     </footer>
   )
 }
