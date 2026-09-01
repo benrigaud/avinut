@@ -48,9 +48,23 @@ function Header() {
       <nav className={`header__mobile-nav${isMenuOpen ? ' is-open' : ''}`}>
         <Link to="/" onClick={() => setIsMenuOpen(false)}>
           Home
+          <span
+            className="header__mobile-nav-arrow"
+            style={{
+              maskImage: `url(${asset('/images/icons/icon-chevron.svg')})`,
+              WebkitMaskImage: `url(${asset('/images/icons/icon-chevron.svg')})`,
+            }}
+          />
         </Link>
         <Link to="/product" onClick={() => setIsMenuOpen(false)}>
           Product
+          <span
+            className="header__mobile-nav-arrow"
+            style={{
+              maskImage: `url(${asset('/images/icons/icon-chevron.svg')})`,
+              WebkitMaskImage: `url(${asset('/images/icons/icon-chevron.svg')})`,
+            }}
+          />
         </Link>
       </nav>
     </header>

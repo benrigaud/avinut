@@ -259,4 +259,10 @@
   .product-card {
     flex-basis: 220px;
   }
+
+  .best-sellers__track {
+    margin: 0 -40px;
+    padding: 0 40px;
+    scroll-padding-left: 40px;
+  }
 }

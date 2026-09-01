@@ -198,8 +198,8 @@ function BestSellers() {
             <span
               className="best-sellers__nav-icon best-sellers__nav-icon--prev"
               style={{
-                maskImage: 'url(/images/icons/icon-chevron.svg)',
-                WebkitMaskImage: 'url(/images/icons/icon-chevron.svg)',
+                maskImage: `url(${asset('/images/icons/icon-chevron.svg')})`,
+                WebkitMaskImage: `url(${asset('/images/icons/icon-chevron.svg')})`,
               }}
             />
           </button>
@@ -213,8 +213,8 @@ function BestSellers() {
             <span
               className="best-sellers__nav-icon"
               style={{
-                maskImage: 'url(/images/icons/icon-chevron.svg)',
-                WebkitMaskImage: 'url(/images/icons/icon-chevron.svg)',
+                maskImage: `url(${asset('/images/icons/icon-chevron.svg')})`,
+                WebkitMaskImage: `url(${asset('/images/icons/icon-chevron.svg')})`,
               }}
             />
           </button>
